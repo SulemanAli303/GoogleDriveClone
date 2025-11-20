@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta content="width=device-width, initial-scale=1" name="viewport">
+	<link href="/css/404Styles.css" rel="stylesheet">
+	<title>404 - Lost in Space</title>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<div class="alien"></div>
+<h1>404</h1>
+<p>Oops! The page you're looking for is lost in space 🚀👾</p>
+<button class="btn-home" onclick="goHome()">Beam Me Up</button>
+
+<script>
+    function goHome () {
+        window.location.href = '/';
+    }
+    
+    // Generate stars for background
+    const starsContainer = document.getElementById ( 'stars' );
+    for ( let i = 0; i < 100; i++ ) {
+        const star = document.createElement ( 'div' );
+        star.classList.add ( 'star' );
+        star.style.top = `${ Math.random () * 100 }%`;
+        star.style.left = `${ Math.random () * 100 }%`;
+        star.style.animationDuration = `${ Math.random () * 3 + 2 }s`;
+        starsContainer.appendChild ( star );
+    }
+</script>
+</body>
+</html>
